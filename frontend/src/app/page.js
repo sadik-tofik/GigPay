@@ -182,7 +182,7 @@ function TaskModal({ task, onClose, onRefresh }) {
                 <Loader2 size={28} className="text-stellar animate-spin" />
               </div>
               <p className="font-semibold text-white">AI Agent Verifying Submission…</p>
-              <p className="text-sm text-muted mt-2">Claude is reviewing the work against requirements.</p>
+              <p className="text-sm text-muted mt-2">Oxlo AI is reviewing the work against requirements.</p>
               <p className="text-xs text-muted mt-1">This takes ~10 seconds</p>
             </div>
           )}
@@ -639,7 +639,7 @@ export default function Home() {
               {[
                 { icon: Shield, color: 'text-brand-500 bg-brand-500/10', title: 'Client locks USDC', desc: 'Bounty goes into Stellar escrow. Cryptographically guaranteed.' },
                 { icon: Briefcase, color: 'text-blue-400 bg-blue-500/10', title: 'Freelancer claims & works', desc: 'Pick a task, complete it, submit a link or notes.' },
-                { icon: Zap, color: 'text-stellar bg-stellar/10', title: 'AI agent verifies', desc: 'Claude reviews the work against requirements impartially.' },
+                { icon: Zap, color: 'text-stellar bg-stellar/10', title: 'AI agent verifies', desc: 'Oxlo AI reviews the work against requirements impartially.' },
                 { icon: CheckCircle, color: 'text-brand-500 bg-brand-500/10', title: 'Instant USDC payout', desc: 'Approved? Stellar sends USDC to your wallet in seconds.' },
               ].map((s, i) => (
                 <div key={i} className="flex gap-3 mb-4 last:mb-0">

@@ -87,7 +87,7 @@ writeEnv(keypair.publicKey(), keypair.secret());
 
 console.log('\n✅ Done! .env has been updated.');
 console.log('\n📌 Next steps:');
-console.log('   1. Open .env → add your ANTHROPIC_API_KEY');
+console.log('   1. Open .env → add your OXLO_API_KEY');
 console.log('   2. Get testnet USDC → https://xlm402.com');
 console.log('   3. pnpm dev');
 console.log(`\n🔗 View wallet: https://stellar.expert/explorer/testnet/account/${keypair.publicKey()}\n`);

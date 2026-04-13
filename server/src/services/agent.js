@@ -1,7 +1,7 @@
 /**
  * GigPay — AI Verification Agent
  *
- * Claude acts as an impartial judge:
+ * Oxlo AI acts as an impartial judge:
  * - Reads the task brief + requirements
  * - Reviews the freelancer's submission
  * - Decides: APPROVE (release payment) or REJECT (return to client)
@@ -103,12 +103,12 @@ const text = response.choices[0]?.message?.content || '';
       checklist: result.checklist || [],
       suggestionsForFreelancer: result.suggestionsForFreelancer || '',
       rawResponse: text,
-      model: 'claude-sonnet-4-20250514',
+      model: 'meta-llama/llama-3.3-70b-instruct',
       verifiedAt: new Date().toISOString(),
     };
   } catch (err) {
     console.error('AI verification error:', err.message);
-    // Fallback for demo if Anthropic key not set
+    // Fallback for demo if OXLO key not set
     return {
       decision: 'APPROVE',
       confidence: 0.82,

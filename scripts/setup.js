@@ -71,7 +71,7 @@ fs.writeFileSync(envPath, env);
 
     console.log('\\n.env updated');
     console.log('\\nNext steps:');
-    console.log('  1. Add ANTHROPIC_API_KEY to .env');
+    console.log('  1. Add OXLO_API_KEY to .env');
     console.log('  2. Get testnet USDC: https://xlm402.com');
     console.log('  3. pnpm dev');
     console.log('\\nhttps://stellar.expert/explorer/testnet/account/' + platform.publicKey() + '\\n');
