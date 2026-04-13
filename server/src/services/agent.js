@@ -13,10 +13,18 @@
  */
 
 import OpenAI from 'openai';
-const client = new OpenAI({
-  apiKey: process.env.OXLO_API_KEY,
-  baseURL: 'https://api.oxlo.ai/v1',
-});
+
+// Lazy-initialized so the server doesn't crash on startup if OXLO_API_KEY is missing
+let _client = null;
+function getClient() {
+  if (!_client) {
+    _client = new OpenAI({
+      apiKey: process.env.OXLO_API_KEY,
+      baseURL: 'https://api.oxlo.ai/v1',
+    });
+  }
+  return _client;
+}
 
 const SYSTEM_PROMPT = `You are GigPay's impartial AI verification agent. You evaluate freelance work submissions against client requirements.
 
@@ -81,7 +89,7 @@ Please verify this submission against the requirements and return your decision 
 
   try {
 
-  const response = await client.chat.completions.create({
+  const response = await getClient().chat.completions.create({
   model: 'meta-llama/llama-3.3-70b-instruct',
   max_tokens: 1500,
   messages: [
