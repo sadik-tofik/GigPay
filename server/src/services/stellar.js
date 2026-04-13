@@ -57,7 +57,7 @@ export async function lockEscrow(taskId, amount, clientWallet) {
           amount: amount.toString(),
         })
       )
-      .addMemo(Memo.text(`gigpay:lock:${taskId.slice(0, 20)}`))
+      .addMemo(Memo.text(`gigpay:lock:${taskId.slice(0, 16)}`))
       .setTimeout(30)
       .build();
 
@@ -110,7 +110,7 @@ export async function releasePayment(taskId, freelancerWallet, amount) {
           amount: amount.toString(),
         })
       )
-      .addMemo(Memo.text(`gigpay:pay:${taskId.slice(0, 20)}`))
+      .addMemo(Memo.text(`gigpay:pay:${taskId.slice(0, 17)}`))
       .setTimeout(30)
       .build();
 
