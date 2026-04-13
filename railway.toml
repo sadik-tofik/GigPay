@@ -1,8 +1,8 @@
 [build]
 builder = "NIXPACKS"
-buildCommand = "cd server && npm install"
+buildCommand = "pnpm install --filter gigpay-server"
 
 [deploy]
-startCommand = "cd server && node src/index.js"
+startCommand = "node server/src/index.js"
 healthcheckPath = "/api/health"
 restartPolicyType = "ON_FAILURE"

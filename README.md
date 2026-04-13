@@ -53,8 +53,7 @@ This will:
 
 ### 4. Configuration
 Add your API keys to the root `.env` file:
--   `OXLO_API_KEY`: Get from [Oxlo.ai](https://oxlo.ai)
--   `ANTHROPIC_API_KEY`: (Optional) For advanced agent features.
+-   `OXLO_API_KEY`: Get from [Oxlo.ai](https://oxlo.ai) for AI agent features.
 
 ## 💻 Running Locally
 
