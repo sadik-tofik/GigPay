@@ -1,0 +1,15 @@
+{
+  "name": "gigpay",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "./node_modules/.bin/concurrently \"pnpm --filter gigpay-server dev\" \"pnpm --filter gigpay-frontend dev\"",
+    "dev:server": "pnpm --filter gigpay-server dev",
+    "dev:frontend": "pnpm --filter gigpay-frontend dev",
+    "setup": "cd server && node setup.mjs",
+    "build": "pnpm --filter gigpay-frontend build"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
